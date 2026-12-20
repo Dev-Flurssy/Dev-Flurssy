@@ -47,6 +47,16 @@ I’m currently deepening my skills in **data analysis**, **machine learning**, 
 
 ---
 
+## Certifications
+
+### Git Version Control & Branching
+- Platform: Learn Git Branching
+- Completed: December 2026
+- Achievement: Successfully completed all 36 levels.
+- Skills: Git, Branching, Merging, Rebasing, Cherry-picking, Git Revert, Fetch, Pull, Push.
+
+---
+
 ## My Mission
 - To build AI solutions that create real impact, tools that help people, support organizations, improve workflows, and solve meaningful problems.  
 - I’m committed to learning continuously, improving myself, and contributing positively to the tech community.
